@@ -49,31 +49,29 @@ public class Main {
         System.out.println("inputArray3: " + Arrays.toString(inputArray3));
         System.out.println("outputArray3: " + Arrays.toString(outputArray3));
 
-       int[]  inputArray4 = {10520, 6750, 8840, 1952, 4790};
-       boolean[] outputArray4 = new boolean[inputArray4.length];
-       for (int i = 0; i < inputArray4.length; i++) {
-           if (inputArray4[i] > 4200) {//Пусть будет 4200 руб. погашения кредита каждый месяц.
-               outputArray4[i] = true;
-           } else {
-               outputArray4[i] = false;
-               break;
+        int[] inputArray4 = {10520, 6750, 8840, 1952, 4790};
+        boolean[] outputArray4 = new boolean[inputArray4.length];
+        for (int i = 0; i < inputArray4.length; i++) {
+            if (inputArray4[i] > 4200) {//Пусть будет 4200 руб. погашения кредита каждый месяц.
+                outputArray4[i] = true;
+            } else {
+                outputArray4[i] = false;
+                break;
 
-           }
+            }
 
-       }
+        }
         System.out.println("Остаток на кредитном счете клиента в начале каждого месяца " + Arrays.toString(inputArray4));
         System.out.println("Динамика платижей: " + Arrays.toString((outputArray4)));
 
-    int[] inputArray5 = {3424, 2354, 1245, 568, 6754};
-    int outputArray5 = 0;
-    for (int profit : inputArray5) {
-        if (profit > 0) {
-            outputArray5++;
+        int[] inputArray5 = {3424, 2354, 1245, 568, 6754};
+        int outputArray5 = 0;
+        for (int profit : inputArray5) {
+            if (profit > 0) {
+                outputArray5++;
+            }
         }
-    }
         System.out.println("inputArray5: " + Arrays.toString(inputArray5));
         System.out.println("Количество рентабельных месяцев: " + outputArray5);
-
     }
-
 }
